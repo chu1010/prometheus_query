@@ -1,0 +1,34 @@
+identity:
+  name: "prometheus_query"
+  author: "chu"
+  label:
+    en_US: "prometheus_query"
+    zh_Hans: "prometheus_query"
+    pt_BR: "prometheus_query"
+    ja_JP: "prometheus_query"
+description:
+  human:
+    en_US: "Prometheus Query Tool"
+    zh_Hans: "Prometheus Query Tool"
+    pt_BR: "Prometheus Query Tool"
+    ja_JP: "Prometheus Query Tool"
+  llm: "Prometheus Query Tool"
+parameters:
+  - name: query
+    type: string
+    required: true
+    label:
+      en_US: Query string
+      zh_Hans: 查询语句
+      pt_BR: Query string
+      ja_JP: クエリ文字列
+    human_description:
+      en_US: "Prometheus Query Tool"
+      zh_Hans: "Prometheus Query Tool"
+      pt_BR: "Prometheus Query Tool"
+      ja_JP: "Prometheus Query Tool"
+    llm_description: "Prometheus Query Tool"
+    form: llm
+extra:
+  python:
+    source: tools/prometheus_query.py

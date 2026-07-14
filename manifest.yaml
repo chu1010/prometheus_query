@@ -1,0 +1,35 @@
+version: 0.0.1
+type: plugin
+author: chu
+name: prometheus_query
+label:
+  en_US: prometheus_query
+  ja_JP: prometheus_query
+  zh_Hans: prometheus_query
+  pt_BR: prometheus_query
+description:
+  en_US: Prometheus Query Tool
+  ja_JP: Prometheus Query Tool
+  zh_Hans: Prometheus Query Tool
+  pt_BR: Prometheus Query Tool
+icon: icon.svg
+icon_dark: icon-dark.svg
+resource:
+  memory: 268435456
+  permission: {}
+plugins:
+  tools:
+    - provider/prometheus_query.yaml
+meta:
+  version: 0.0.1
+  arch:
+    - amd64
+    - arm64
+  runner:
+    language: python
+    version: "3.12"
+    entrypoint: main
+  minimum_dify_version: null
+created_at: 2026-07-14T14:12:56.1224791+08:00
+privacy: PRIVACY.md
+verified: false
